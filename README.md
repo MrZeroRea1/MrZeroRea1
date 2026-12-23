@@ -14,3 +14,4 @@ Welcome to my GitHub profile - [@MrAngRea1](https://github.com/MrZeroRea1). I'm 
 ### 📫 How to reach me
 
 - GitHub: [@MrAngRea1](https://github.com/MrZeroRea1)
+- Discord: [@mr_a_rea1](https://discord.com/users/1401960189602697337)
